@@ -1,46 +1,101 @@
-# Getting Started with Create React App
+🛒 E-Commerce Product Catalog (React + TypeScript)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive mini e-commerce frontend built with React and TypeScript.
+This project simulates a real-world shopping experience by fetching products from a public API, displaying product details, and managing a persistent shopping cart.
 
-## Available Scripts
+🚀 Features
 
-In the project directory, you can run:
+✅ Fetch products from a public API
+✅ Product listing (Home page)
+✅ Product details page
+✅ Add products to cart
+✅ Remove products from cart
+✅ Cart total price calculation
+✅ Persistent cart using LocalStorage
+✅ Responsive design (Mobile & Desktop)
+✅ Clean and professional UI
 
-### `npm start`
+🛠️ Tech Stack
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+React.js (Create React App)
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+TypeScript
 
-### `npm test`
+React Router
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Context API (Global state management)
 
-### `npm run build`
+LocalStorage
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+CSS (Responsive design)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Git & GitHub
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
+📂 Project Structure
+src/
+ ├─ components/
+ │   ├─ Navbar.tsx
+ │   ├─ ProductCard.tsx
+ ├─ context/
+ │   └─ CartContext.tsx
+ ├─ models/
+ │   └─ Product.ts
+ ├─ pages/
+ │   ├─ Home.tsx
+ │   ├─ ProductDetails.tsx
+ │   └─ Cart.tsx
+ ├─ App.tsx
+ ├─ index.tsx
+ ├─ App.css
+ └─ index.css
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+ ▶️ Getting Started
+1️⃣ Clone the repository
+git clone https://github.com/asegithub2023/ecommerce-catalog.git
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+2️⃣ Navigate into the project
+cd ecommerce-catalog
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+3️⃣ Install dependencies
+npm install
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+4️⃣ Start the development server
+npm start
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+The app will run at:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+http://localhost:3000
+
+
+🧠 Learning Objectives
+
+This project demonstrates:
+
+API consumption with fetch
+
+React Router navigation
+
+Global state using Context API
+
+Type-safe models with TypeScript
+
+Persistent state with LocalStorage
+
+Clean component-based architecture
+
+Responsive UI for real users
+
+🌍 Live Demo
+
+🚀 Deployment coming soon (Netlify)
+
+👤 Author
+
+Asefa Negash
+GitHub: https://github.com/asegithub2023
+
+📄 License
+
+This project is open-source and free to use for learning and portfolio purposes.
